@@ -15,3 +15,5 @@ SQLServer
 * [2 查看sqlserver被锁的表以及如何解锁](https://github.com/landy8530/database-example/wiki/2-%E6%9F%A5%E7%9C%8Bsqlserver%E8%A2%AB%E9%94%81%E7%9A%84%E8%A1%A8%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E8%A7%A3%E9%94%81)
 
 Mysql
+* [1 centos 7.2 mysql5.7 不区分表名大小写](https://github.com/landy8530/database-example/wiki/2-mysql5.7.x:this-is-incompatible-with-DISTINCT)
+* [2 mysql5.7.x:this is incompatible with DISTINCT](https://github.com/landy8530/database-example/wiki/2-mysql5.7.x:this-is-incompatible-with-DISTINCT)
