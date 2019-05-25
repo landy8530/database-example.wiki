@@ -11,7 +11,7 @@ Oracle
 * [10 抛出自定义错误](https://github.com/landy8530/database-example/wiki/10-Oracle%E6%8A%9B%E5%87%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E9%94%99%E8%AF%AF)
 
 SQLServer
-* 1 SqlServer列与逗号分隔字符串互相转换
-* 2 查看sqlserver被锁的表以及如何解锁
+* [1 SqlServer列与逗号分隔字符串互相转换](https://github.com/landy8530/database-example/wiki/1-SqlServer-%E5%88%97%E4%B8%8E%E9%80%97%E5%8F%B7%E5%88%86%E9%9A%94%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%BA%92%E7%9B%B8%E8%BD%AC%E6%8D%A2)
+* [2 查看sqlserver被锁的表以及如何解锁](https://github.com/landy8530/database-example/wiki/2-%E6%9F%A5%E7%9C%8Bsqlserver%E8%A2%AB%E9%94%81%E7%9A%84%E8%A1%A8%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E8%A7%A3%E9%94%81)
 
 Mysql
