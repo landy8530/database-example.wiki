@@ -11,5 +11,7 @@ Oracle
 * [10 抛出自定义错误](https://github.com/landy8530/database-example/wiki/10-Oracle%E6%8A%9B%E5%87%BA%E8%87%AA%E5%AE%9A%E4%B9%89%E9%94%99%E8%AF%AF)
 
 SQLServer
+* 1 SqlServer列与逗号分隔字符串互相转换
+* 2 查看sqlserver被锁的表以及如何解锁
 
 Mysql
